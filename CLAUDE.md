@@ -221,7 +221,7 @@ t('yourStringKey')
 ## Environment & Requirements
 
 - **Node**: `^24.22.3 || >=26.13.1`
-- **pnpm**: 11 (`packageManager` pins `pnpm@11.12.0`, enable via `corepack enable`)
+- **pnpm**: 12 (`packageManager` pins `pnpm@12.29.0`, see the [installation guide](https://pnpm.io/installation), Corepack 0.34.4 and older cannot launch pnpm 12)
 - **TypeScript**: `6.0.3`
 - **Astro**: 7 (astro-richtext-renderer peer `^7.4.7`)
 - **Database**: Postgres (default)

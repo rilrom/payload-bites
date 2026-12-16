@@ -24,7 +24,7 @@ To help me work on new features, you can create a new feature request post in [G
 
 ### Installation & requirements
 
-Payload bites is structured as a monorepo. To install all required dependencies, you have to run `pnpm install` once in the root directory. Please note that pnpm is required, yarn or npm will not work. pnpm 11 is required. In most systems, the easiest way to install pnpm is to run `corepack enable` in your terminal.
+Payload bites is structured as a monorepo. To install all required dependencies, you have to run `pnpm install` once in the root directory. Please note that pnpm is required, yarn or npm will not work. Follow the [pnpm installation guide](https://pnpm.io/installation) to install pnpm 12. If you use Corepack, it must be newer than 0.34.4, because older versions cannot launch pnpm 12.
 
 Node ^24.22.3 or >=26.13.1 is required. You can check your current node version by typing `node --version` in your terminal. The easiest way to switch between different node versions is to use [nvm](https://github.com/nvm-sh/nvm#intro).
 
