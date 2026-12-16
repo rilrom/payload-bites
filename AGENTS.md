@@ -166,7 +166,7 @@ Packages use dual compilation:
 - **TypeScript** (`tsc`) - Generates type definitions (`.d.ts`)
 - **SWC** - Transpiles code for fast builds
 
-Build process copies non-TS assets (CSS, images, etc.) via `copyfiles`.
+Build process copies non-TS assets (CSS, images, etc.) via `scripts/copy-assets.mjs`, which each package runs as `pnpm copy-assets`.
 
 ### TypeScript configuration
 All packages extend `@payload-bites/typescript-config/base.json`:

@@ -48,7 +48,6 @@
 		"@swc/cli": "0.7.10",
 		"@swc/core": "1.15.43",
 		"chokidar": "4.0.3",
-		"copyfiles": "2.4.1",
 		"stylelint": "16.26.1",
 		"stylelint-config-standard": "39.0.1",
 		"turbo": "2.11.14",

@@ -12,7 +12,11 @@
 		},
 		"build": {
 			"dependsOn": ["^build"],
-			"inputs": ["$TURBO_DEFAULT$", ".env*"],
+			"inputs": [
+				"$TURBO_DEFAULT$",
+				"$TURBO_ROOT$/scripts/copy-assets.mjs",
+				".env*"
+			],
 			"outputs": [".next/**", "!.next/cache/**", "dist/**"],
 			"env": [
 				"PAYLOAD_SECRET",
